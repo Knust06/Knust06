@@ -1,38 +1,38 @@
 # Lucas Knust
 
-**Analista de Sistemas @ Polo Capital | C#/.NET | LLMs, RAG e Agentes de IA**
+**Analista de Sistemas na Polo Capital | C#/.NET | Integração de sistemas e automação | IA aplicada**
 
-🇺🇸 [Read in English](README.md)
+[Read in English](README.md)
 
-Desenvolvo e integro aplicações de negócio em C#/.NET, com foco em levar LLMs, RAG e agentes de IA para software confiável e pensado para produção.
+Desenvolvo sistemas financeiros em C#/.NET na Polo Capital. Integro aplicações por meio de APIs REST e automatizo rotinas operacionais. Comecei minha carreira como analista de qualidade de software (QA) na BRQ Digital Solutions, onde fiz testes manuais e automatizados em um projeto do BTG Pactual.
 
-> **Escopo dos repositórios:** tudo o que está publicado aqui é projeto pessoal ou acadêmico. O código profissional fica em Azure Repos privados e não é espelhado aqui.
+Em meus projetos pessoais, desenvolvo ferramentas que acompanham as cotas de uso de serviços de IA e distribuem tarefas de desenvolvimento entre agentes conforme a complexidade e os recursos disponíveis.
 
-## Perfil
+## Projetos públicos
 
-- Analista de Sistemas na **Polo Capital**
-- Bacharel em **Ciência da Computação**, Universidade Veiga de Almeida
-- Pós-graduação em **Machine Learning Engineering**, FIAP (concluída)
-- Pós-graduação em **Agentes de IA**, FIAP (em andamento)
-- Antes: qualidade de software e automação de testes na **BRQ**, em projeto para o **BTG Pactual**
-- Rio de Janeiro, Brasil
+- [**Painel de expectativas de mercado do Banco Central**](https://github.com/Knust06/bcb-market-expectations-wpf) — Aplicação desktop em .NET 8 e WPF, com a arquitetura MVVM. Consulta a API pública do Banco Central, exibe gráficos das expectativas para IPCA, IGP-M e Selic e exporta os resultados em CSV.
+- [**Bitcoin Price Predictor Web**](https://github.com/Knust06/bitcoin-predictor-web) — Interface em Next.js e TypeScript para um projeto acadêmico de previsão do preço do Bitcoin. Contribuí para o desenvolvimento do modelo LSTM. O código da interface é público e as previsões dependem de uma API separada.
 
-## Stack
+Os repositórios públicos contêm projetos pessoais e acadêmicos. O código profissional fica em repositórios privados no Azure Repos.
 
-- **IA e dados:** Python, FastAPI, Machine Learning, LLMs, agentes de IA, RAG, MLOps, Docker
-- **Software de negócio:** C#, .NET, WPF, Windows Forms, Windows Services, DevExpress, SQL Server
-- **Integração e entrega:** REST APIs, Git, Azure DevOps, CI/CD, automação de processos
+## Competências técnicas
 
-## Projetos públicos em destaque
+| Área | Tecnologias |
+| --- | --- |
+| Desenvolvimento de aplicações | C#, .NET, WPF, Windows Forms, Windows Services, DevExpress e SQL Server |
+| Integração e entrega | APIs REST, Git, Azure DevOps, CI/CD e Docker |
+| IA e dados | Python, FastAPI, aprendizado de máquina, MLOps, LLMs, RAG e agentes de IA |
 
-- [**FIAP ML Engineering Tech Challenges**](https://github.com/Knust06/fiap-ml-engineering-tech-challenges): API de dados de vitivinicultura da Embrapa (FastAPI, web scraping) e API de previsão do preço do Bitcoin (LSTM com TensorFlow/Keras).
-- [**Bitcoin Price Predictor Web**](https://github.com/Knust06/bitcoin-predictor-web): frontend em Next.js e TypeScript para a API experimental de previsão.
-- [**BCB Market Expectations Dashboard**](https://github.com/Knust06/bcb-market-expectations-wpf): app .NET 8 WPF (MVVM, REST assíncrono, gráficos com OxyPlot, exportação CSV) com as expectativas de mercado do Banco Central para IPCA, IGP-M e Selic.
+## Formação acadêmica
 
-## Foco atual
+- **Agentes de IA** — Pós-graduação em andamento na FIAP
+- **Machine Learning Engineering** — Pós-graduação concluída na FIAP
+- **Ciência da Computação** — Bacharelado pela Universidade Veiga de Almeida
 
-Agentes de IA e arquiteturas multiagente · RAG e gestão de contexto · integração de LLMs com APIs e sistemas de negócio · arquitetura de software com IA
+## Estudos atuais
+
+Estudo como os agentes de IA compartilham contexto, recuperam informações relevantes e interagem com sistemas existentes por meio de APIs.
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/lucas-knust/)
+[LinkedIn](https://www.linkedin.com/in/lucas-knust/) · Rio de Janeiro, Brasil

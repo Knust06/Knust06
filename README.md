@@ -1,38 +1,38 @@
 # Lucas Knust
 
-**System Analyst @ Polo Capital | C#/.NET | LLMs, RAG & AI Agents**
+**Systems Analyst at Polo Capital | C#/.NET | Systems Integration & Automation | Applied AI**
 
-🇧🇷 [Leia em português](README.pt-BR.md)
+[Leia em português](README.pt-BR.md)
 
-I build and integrate business applications in C#/.NET and I'm focused on bringing LLMs, RAG, and AI agents into reliable, production-minded software.
+I develop financial software in C#/.NET at Polo Capital. I connect applications through REST APIs and automate operational tasks. I started my career as a QA analyst at BRQ Digital Solutions, working on manual and automated tests for BTG Pactual.
 
-> **Repository scope:** everything published here is a personal or academic project. Professional source code lives in private Azure Repos and is not mirrored here.
+Outside work, I build tools that track AI usage limits and route development tasks to agents based on task complexity and available capacity.
 
-## Profile
+## Public projects
 
-- System Analyst at **Polo Capital**
-- B.Sc. in **Computer Science**, Universidade Veiga de Almeida
-- Postgraduate degree in **Machine Learning Engineering**, FIAP (completed)
-- Postgraduate degree in **AI Agents**, FIAP (in progress)
-- Previously: software quality and test automation at **BRQ**, on a project for **BTG Pactual**
-- Rio de Janeiro, Brazil
+- [**BCB Market Expectations Dashboard**](https://github.com/Knust06/bcb-market-expectations-wpf) — A .NET 8 desktop app that queries the Central Bank of Brazil’s public API, charts expectations for IPCA, IGP-M and the Selic rate, and exports the results to CSV. Built with WPF and MVVM.
+- [**Bitcoin Price Predictor Web**](https://github.com/Knust06/bitcoin-predictor-web) — A Next.js and TypeScript interface for an academic forecasting project. I contributed to the LSTM model. The frontend is public, and running predictions requires a separate API.
 
-## Stack
+My public repositories contain personal and academic work. Professional source code stays in private Azure Repos.
 
-- **AI & data:** Python, FastAPI, Machine Learning, LLMs, AI agents, RAG, MLOps, Docker
-- **Business software:** C#, .NET, WPF, Windows Forms, Windows Services, DevExpress, SQL Server
-- **Integration & delivery:** REST APIs, Git, Azure DevOps, CI/CD, process automation
+## Technical skills
 
-## Selected Public Projects
+| Area | Technologies |
+| --- | --- |
+| Application development | C#, .NET, WPF, Windows Forms, Windows Services, DevExpress, SQL Server |
+| Integration and delivery | REST APIs, Git, Azure DevOps, CI/CD, Docker |
+| AI and data | Python, FastAPI, machine learning, MLOps, LLMs, RAG, AI agents |
 
-- [**FIAP ML Engineering Tech Challenges**](https://github.com/Knust06/fiap-ml-engineering-tech-challenges): Embrapa viticulture data API (FastAPI, web scraping) and a Bitcoin price-prediction API (TensorFlow/Keras LSTM).
-- [**Bitcoin Price Predictor Web**](https://github.com/Knust06/bitcoin-predictor-web): Next.js and TypeScript frontend for the experimental prediction API.
-- [**BCB Market Expectations Dashboard**](https://github.com/Knust06/bcb-market-expectations-wpf): .NET 8 WPF app (MVVM, async REST, OxyPlot charts, CSV export) for Central Bank of Brazil IPCA, IGP-M, and Selic expectations.
+## Education
 
-## Current Focus
+- **AI Agents** — Postgraduate specialization in progress, FIAP
+- **Machine Learning Engineering** — Postgraduate specialization completed, FIAP
+- **Computer Science** — B.Sc., Universidade Veiga de Almeida
 
-AI agents and multi-agent architectures · RAG and context management · LLM integration with APIs and business systems · architecture for AI-enabled software
+## Currently exploring
+
+I’m studying how agents share context, retrieve relevant information and interact with existing systems through APIs.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/lucas-knust/)
+[LinkedIn](https://www.linkedin.com/in/lucas-knust/) · Rio de Janeiro, Brazil
